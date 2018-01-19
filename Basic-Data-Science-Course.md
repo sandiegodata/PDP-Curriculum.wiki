@@ -5,6 +5,15 @@ For data-science algorithms, cover only regression and clustering
 
 Regression: linear, [logit and probit](https://www.methodsconsultants.com/tutorial/what-is-the-difference-between-logit-and-probit-models/)
 
+Major Topics:
+* Data Science Process, Data Analysis Process
+* Data exploration with Tableau
+* Python & Pandas
+* Basic Statistics
+* Supervised learning: regression
+* Unsupervised learning: k-Means clustering
+
+
 
 ## Online Courses
 
