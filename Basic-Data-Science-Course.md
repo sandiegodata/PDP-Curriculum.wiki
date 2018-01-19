@@ -5,6 +5,7 @@
 * Data exploration with Tableau
 * Python & Pandas
 * Basic Statistics
+* Working with public data. Demographics
 * Supervised learning: regression, linear, [logit and probit](https://www.methodsconsultants.com/tutorial/what-is-the-difference-between-logit-and-probit-models/)
 
 * Unsupervised learning: k-Means clustering
