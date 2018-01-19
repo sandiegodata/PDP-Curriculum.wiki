@@ -1,0 +1,13 @@
+
+The course should probably start with basic data work using Tableau. 
+
+For data-science algorithms, cover only regression and clustering
+
+Regression: linear, [logit and probit](https://www.methodsconsultants.com/tutorial/what-is-the-difference-between-logit-and-probit-models/)
+
+
+## Online Courses
+
+* [Online courses ranked by a data scientist](https://medium.freecodecamp.org/i-ranked-all-the-best-data-science-intro-courses-based-on-thousands-of-data-points-db5dc7e3eb8e)
+* [Harvard's CS109](http://cs109.github.io/2015/pages/videos.html)
+* Udemy's highly rated [Data Science A-Z](https://www.udemy.com/datascience/?siteID=SAyYsTvLiGQ-74PPGX1tq29dAOjPyk.ZdQ&LSNPUBID=SAyYsTvLiGQ)
