@@ -12,8 +12,15 @@ Major Topics:
 * Basic Statistics
 * Supervised learning: regression
 * Unsupervised learning: k-Means clustering
+* Text Processing
 
+## Data Sources
 
+* [Stanford social media datasets](https://snap.stanford.edu/data/com-Youtube.html)
+* [Twitter Dataset](http://socialcomputing.asu.edu/datasets/Twitter)
+* [Common Crawl](https://aws.amazon.com/public-datasets/common-crawl/)
+* [Google n-Gram](https://aws.amazon.com/datasets/google-books-ngrams/)
+* [PUMS in RFF](https://docs.data.world/uscensus/#42---ontology)
 
 ## Online Courses
 
