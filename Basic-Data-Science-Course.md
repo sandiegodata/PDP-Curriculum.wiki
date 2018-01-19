@@ -1,16 +1,12 @@
 
-The course should probably start with basic data work using Tableau. 
-
-For data-science algorithms, cover only regression and clustering
-
-Regression: linear, [logit and probit](https://www.methodsconsultants.com/tutorial/what-is-the-difference-between-logit-and-probit-models/)
-
-Major Topics:
+ 
+## Major Topics:
 * Data Science Process, Data Analysis Process
 * Data exploration with Tableau
 * Python & Pandas
 * Basic Statistics
-* Supervised learning: regression
+* Supervised learning: regression, linear, [logit and probit](https://www.methodsconsultants.com/tutorial/what-is-the-difference-between-logit-and-probit-models/)
+
 * Unsupervised learning: k-Means clustering
 * Text Processing
 
